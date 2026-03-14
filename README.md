@@ -15,10 +15,10 @@ Primary stacks: TypeScript · React · Python · Three.js · Node.js · WebGL
 |---------|-------------|-------|
 | [motionplate](https://github.com/socialawy-dev/motionplate) | Cinematic sequence builder — static images → video via a spec/engine/composer architecture | React 19, TypeScript, Canvas, MediaRecorder |
 | [AudioFormation](https://github.com/socialawy/AudioFormation) | Production audio pipeline — TTS, SFX, mixing, M4B audiobook export | Python, FastAPI, edge-tts, FFmpeg |
+| [loco-tunes](https://github.com/socialawy/loco-tunes) | Web-based music generation — procedural algorithmic composition with multi-genre support | Next.js, TypeScript, Tailwind, Web Audio API |
 | [VirtuaStudio](https://github.com/socialawy/VirtuaStudio) | 3D virtual studio with configurable cameras and WebGL rendering | React, Three.js, Zustand, MediaPipe |
 | [VideoFormation](https://github.com/socialawy/VideoFormation-Schema) | JSON-driven video production pipeline (just the schema for now) — blueprint as source of truth | Node.js, React 19, TypeScript, AJV |
-| [void-engine](https://github.com/socialawy/void-engine) | 3D browser engine with physics, terminal UI, and AI-assisted scene control | React, Three.js, Rapier physics |
-| [image-handling](https://github.com/socialawy/image-handling) | Batch image processing — 10+ formats, social templates, watermarks, compression | Python, Pillow |
+| [GRID](https://github.com/socialawy/GRID) | ASCII-core Creative Intermediate Representation — cross-media format for ASCII art, audio, and 3D | JavaScript, Three.js, JSON Schema |
 
 ---
 
@@ -33,5 +33,5 @@ Technical capability is a working tool, not a side note.
 
 ### Also
 
-Building **Doxascope** — a novel, a game, and a connected world.
+Building **[doxascope.com](https://doxascope.com)** — a novel, a game, and a connected world.
 Arabic fiction meets multimedia architecture. Coming soon.
