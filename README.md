@@ -5,6 +5,7 @@ e-payment systems, fintech, government digitization at national scale.
 I also build tools. A lot of them.
 
 ---
+Opening my personal projects now.
 
 ### What I build
 
